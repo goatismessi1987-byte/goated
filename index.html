@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOATED - Life Management Suite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #00E5FF;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    body.dark {
+      --bg: #050505;
+      --card: rgba(20, 20, 20, 0.7);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #ffffff;
+      --text-muted: #9ca3af;
+      --input-bg: rgba(255, 255, 255, 0.05);
+    }
+
+    body.light {
+      --bg: #F1F5F9;
+      --card: rgba(255, 255, 255, 0.9);
+      --border: rgba(15, 23, 42, 0.15);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --input-bg: rgba(0, 0, 0, 0.05);
+    }
+
+    body {
+      font-family: 'Inter', 'Hind Siliguri', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      overflow-x: hidden;
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .glass {
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      transition: background var(--transition), border var(--transition);
+    }
+
+    .neon-text {
+      text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    input, select, textarea {
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px;
+      transition: border-color var(--transition), background var(--transition);
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: var(--card);
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: #000;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="dark">
+  <div id="root"></div>
+  <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

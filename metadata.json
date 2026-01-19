@@ -1,0 +1,8 @@
+{
+  "name": "GOATED - Life Management",
+  "description": "A high-end, premium life management suite featuring a secure vault, smart scheduler, and advanced finance tracking with a hyper-minimalist futuristic aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
